@@ -79,6 +79,56 @@ def _tokenize_name(name: str) -> set:
     return set(normalized.split())
 
 
+def _map_ffpundit_team_to_fpl_code(
+    team_name: str,
+    teams_df: Optional[pd.DataFrame] = None,
+) -> Optional[int]:
+    """Map FFPundit team name to FPL team_code.
+    
+    Args:
+        team_name: FFPundit team name (e.g., "Newcastle")
+        teams_df: DataFrame with columns: id, name, code (from teams.csv)
+        
+    Returns:
+        FPL team_code (int) or None if mapping unavailable
+    """
+    if teams_df is None:
+        return None
+    
+    normalized_team = _normalize_name(team_name)
+    for _, team_row in teams_df.iterrows():
+        if _normalize_name(team_row["name"]) == normalized_team:
+            return int(team_row["code"])
+    
+    logger.warning(f"No team code mapping for {team_name}")
+    return None
+
+
+def _map_ffpundit_team_to_fpl_code(
+    team_name: str,
+    teams_df: Optional[pd.DataFrame] = None,
+) -> Optional[int]:
+    """Map FFPundit team name to FPL team_code.
+    
+    Args:
+        team_name: FFPundit team name (e.g., "Newcastle")
+        teams_df: DataFrame with columns: id, name, code (from teams.csv)
+        
+    Returns:
+        FPL team_code (int) or None if mapping unavailable
+    """
+    if teams_df is None:
+        return None
+    
+    normalized_team = _normalize_name(team_name)
+    for _, team_row in teams_df.iterrows():
+        if _normalize_name(team_row["name"]) == normalized_team:
+            return int(team_row["code"])
+    
+    logger.warning(f"No team code mapping for {team_name}")
+    return None
+
+
 def match_player_names(
     ffpundit_df: pd.DataFrame,
     fpl_df: pd.DataFrame,
@@ -88,14 +138,16 @@ def match_player_names(
     """Match FFPundit player names to FPL player IDs.
     
     Strategy:
-    1. Try exact match (case-insensitive, whitespace-normalized)
-    2. Fall back to fuzzy match (token-based, threshold 0.50)
-    3. If no match, log warning and return row with player_id=NaN, match_type="skipped"
+    1. Try exact match within team (case-insensitive, whitespace-normalized)
+    2. Fall back to fuzzy match within team (token-based, threshold 0.50)
+    3. If no match in team, try exact match across all players
+    4. If still no match, try fuzzy match across all players
+    5. If no match, log warning and return row with player_id=NaN, match_type="skipped"
     
     Args:
         ffpundit_df: DataFrame with columns: team, player_name, starting_pct
         fpl_df: DataFrame with columns: id, web_name, team_code, ...
-        teams_df: DataFrame with columns: id, name (unused, kept for API compatibility)
+        teams_df: DataFrame with columns: id, name, code (optional, enables team-scoped matching)
         fuzzy_threshold: Minimum similarity ratio for fuzzy match (0.50)
         
     Returns:
@@ -111,7 +163,59 @@ def match_player_names(
         
         normalized_ffpundit = _normalize_name(ffpundit_name)
         
-        # Try exact match (full string)
+        # Determine FPL team_code for the FFPundit team
+        fpl_team_code = _map_ffpundit_team_to_fpl_code(team_name, teams_df)
+        
+        # Phase 1: Try exact match within team
+        if fpl_team_code is not None:
+            exact_matches = fpl_df[
+                (fpl_df["team_code"] == fpl_team_code) &
+                (fpl_df["web_name"].apply(lambda x: _normalize_name(x) == normalized_ffpundit))
+            ]
+            
+            if len(exact_matches) > 0:
+                matched_row = exact_matches.iloc[0]
+                results.append({
+                    "player_id": matched_row["id"],
+                    "player_name": ffpundit_name,
+                    "starting_pct": start_pct,
+                    "matched_fpl_name": matched_row["web_name"],
+                    "match_type": "exact",
+                    "team": team_name,
+                })
+                continue
+        
+        # Phase 2: Try fuzzy match within team
+        if fpl_team_code is not None:
+            ffpundit_tokens = _tokenize_name(normalized_ffpundit)
+            best_score = -1
+            best_match = None
+            
+            for _, candidate in fpl_df[fpl_df["team_code"] == fpl_team_code].iterrows():
+                candidate_tokens = _tokenize_name(candidate["web_name"])
+                if not ffpundit_tokens or not candidate_tokens:
+                    continue
+                
+                common = len(ffpundit_tokens & candidate_tokens)
+                denom = min(len(ffpundit_tokens), len(candidate_tokens))
+                score = common / denom if denom > 0 else 0
+                
+                if score > best_score:
+                    best_score = score
+                    best_match = candidate
+            
+            if best_score >= fuzzy_threshold:
+                results.append({
+                    "player_id": best_match["id"],
+                    "player_name": ffpundit_name,
+                    "starting_pct": start_pct,
+                    "matched_fpl_name": best_match["web_name"],
+                    "match_type": "fuzzy",
+                    "team": team_name,
+                })
+                continue
+        
+        # Phase 3: Try exact match across all players
         exact_matches = fpl_df[
             fpl_df["web_name"].apply(lambda x: _normalize_name(x) == normalized_ffpundit)
         ]
@@ -128,8 +232,7 @@ def match_player_names(
             })
             continue
         
-        # Try fuzzy match: find best token overlap
-        # Score bidirectionally: how many tokens match from either side
+        # Phase 4: Try fuzzy match across all players
         ffpundit_tokens = _tokenize_name(normalized_ffpundit)
         best_score = -1
         best_match = None
@@ -139,8 +242,6 @@ def match_player_names(
             if not ffpundit_tokens or not candidate_tokens:
                 continue
             
-            # Score: common tokens / min(ffpundit_tokens, candidate_tokens)
-            # This handles both "silva" vs "silva joão silva" and vice versa
             common = len(ffpundit_tokens & candidate_tokens)
             denom = min(len(ffpundit_tokens), len(candidate_tokens))
             score = common / denom if denom > 0 else 0
@@ -197,6 +298,8 @@ def build_output_dataframe(
     """
     result = pd.DataFrame({
         "player_id": matches["player_id"],
+        "player_name": matches["player_name"],
+        "team": matches["team"],
         "season": season,
         "gw": gameweek,
         "ffpundit_start_pct": matches["starting_pct"],
@@ -221,7 +324,7 @@ def main(
         fpl_players_csv: Path to FPL players.csv
         season: Season string (e.g., "2026-27")
         gameweek: Gameweek number (1-38)
-        teams_csv: Path to teams.csv (optional, for team name mapping)
+        teams_csv: Path to teams.csv (required for team-scoped matching)
         
     Returns:
         Matched output DataFrame, ready for inference

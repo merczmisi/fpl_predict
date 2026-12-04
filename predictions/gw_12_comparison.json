@@ -1,0 +1,284 @@
+{
+  "gw": 12,
+  "season": "2026-27",
+  "total_players": 667,
+  "models": {
+    "model": {
+      "mae": 1.1400539730134933,
+      "rmse": 2.1871264492359663,
+      "correlation": 0.5233322260593634
+    },
+    "ffpundit": {
+      "mae": 1.225736131934033,
+      "rmse": 2.255213281383323,
+      "correlation": 0.5107789280327829
+    }
+  },
+  "head_to_head": {
+    "model_wins": 162,
+    "ffpundit_wins": 139,
+    "ties": 366,
+    "model_win_rate": 0.243,
+    "ffpundit_win_rate": 0.208
+  },
+  "per_position": {
+    "DEF": {
+      "count": 217,
+      "model": {
+        "mae": 1.1719953917050692,
+        "rmse": 2.064498065553177
+      },
+      "ffpundit": {
+        "mae": 1.257700460829493,
+        "rmse": 2.1607489111747475
+      }
+    },
+    "FWD": {
+      "count": 79,
+      "model": {
+        "mae": 1.240075949367088,
+        "rmse": 2.428416731696767
+      },
+      "ffpundit": {
+        "mae": 1.1483797468354424,
+        "rmse": 2.2881141646298477
+      }
+    },
+    "GKP": {
+      "count": 73,
+      "model": {
+        "mae": 0.6809589041095888,
+        "rmse": 1.4934165389817102
+      },
+      "ffpundit": {
+        "mae": 0.8982054794520549,
+        "rmse": 1.785619300878895
+      }
+    },
+    "MID": {
+      "count": 298,
+      "model": {
+        "mae": 1.2027416107382551,
+        "rmse": 2.343799043513722
+      },
+      "ffpundit": {
+        "mae": 1.3032013422818793,
+        "rmse": 2.4114229097494344
+      }
+    }
+  },
+  "top_10_accuracy": {
+    "model_correct": 0,
+    "ffpundit_correct": 0,
+    "model_top_10": [
+      {
+        "player_id": 411,
+        "web_name": "Haaland",
+        "predicted": 5.265,
+        "actual": 9
+      },
+      {
+        "player_id": 124,
+        "web_name": "Gro\u00df",
+        "predicted": 5.231,
+        "actual": 2
+      },
+      {
+        "player_id": 426,
+        "web_name": "B.Fernandes",
+        "predicted": 5.146,
+        "actual": 4
+      },
+      {
+        "player_id": 68,
+        "web_name": "Tavernier",
+        "predicted": 5.134,
+        "actual": 10
+      },
+      {
+        "player_id": 264,
+        "web_name": "Bobb",
+        "predicted": 5.006,
+        "actual": 0
+      },
+      {
+        "player_id": 366,
+        "web_name": "Wirtz",
+        "predicted": 4.984,
+        "actual": 7
+      },
+      {
+        "player_id": 379,
+        "web_name": "Isak",
+        "predicted": 4.696,
+        "actual": 2
+      },
+      {
+        "player_id": 79,
+        "web_name": "Evanilson",
+        "predicted": 4.162,
+        "actual": 7
+      },
+      {
+        "player_id": 346,
+        "web_name": "Calvert-Lewin",
+        "predicted": 4.141,
+        "actual": 7
+      },
+      {
+        "player_id": 512,
+        "web_name": "Kudus",
+        "predicted": 4.023,
+        "actual": 3
+      }
+    ],
+    "ffpundit_top_10": [
+      {
+        "player_id": 411,
+        "web_name": "Haaland",
+        "predicted": 8.074,
+        "actual": 9
+      },
+      {
+        "player_id": 124,
+        "web_name": "Gro\u00df",
+        "predicted": 8.021,
+        "actual": 2
+      },
+      {
+        "player_id": 68,
+        "web_name": "Tavernier",
+        "predicted": 7.873,
+        "actual": 10
+      },
+      {
+        "player_id": 264,
+        "web_name": "Bobb",
+        "predicted": 7.677,
+        "actual": 0
+      },
+      {
+        "player_id": 366,
+        "web_name": "Wirtz",
+        "predicted": 7.643,
+        "actual": 7
+      },
+      {
+        "player_id": 379,
+        "web_name": "Isak",
+        "predicted": 7.201,
+        "actual": 2
+      },
+      {
+        "player_id": 79,
+        "web_name": "Evanilson",
+        "predicted": 6.382,
+        "actual": 7
+      },
+      {
+        "player_id": 346,
+        "web_name": "Calvert-Lewin",
+        "predicted": 6.349,
+        "actual": 7
+      },
+      {
+        "player_id": 597,
+        "web_name": "Suzuki",
+        "predicted": 6.293,
+        "actual": 2
+      },
+      {
+        "player_id": 40,
+        "web_name": "Rogers",
+        "predicted": 6.125,
+        "actual": 2
+      }
+    ]
+  },
+  "worst_misses": {
+    "model": [
+      {
+        "player_id": 339,
+        "web_name": "Longstaff",
+        "position": "MID",
+        "predicted": 2.471,
+        "actual": 19,
+        "error": -16.53
+      },
+      {
+        "player_id": 515,
+        "web_name": "Maddison",
+        "position": "MID",
+        "predicted": 1.995,
+        "actual": 16,
+        "error": -14.0
+      },
+      {
+        "player_id": 87,
+        "web_name": "Ajer",
+        "position": "DEF",
+        "predicted": 1.782,
+        "actual": 14,
+        "error": -12.22
+      },
+      {
+        "player_id": 95,
+        "web_name": "O.Dango",
+        "position": "MID",
+        "predicted": 1.927,
+        "actual": 14,
+        "error": -12.07
+      },
+      {
+        "player_id": 290,
+        "web_name": "Slater",
+        "position": "MID",
+        "predicted": 2.214,
+        "actual": 13,
+        "error": -10.79
+      }
+    ],
+    "ffpundit": [
+      {
+        "player_id": 339,
+        "web_name": "Longstaff",
+        "position": "MID",
+        "predicted": 2.801,
+        "actual": 19,
+        "error": -16.2
+      },
+      {
+        "player_id": 515,
+        "web_name": "Maddison",
+        "position": "MID",
+        "predicted": 1.995,
+        "actual": 16,
+        "error": -14.0
+      },
+      {
+        "player_id": 95,
+        "web_name": "O.Dango",
+        "position": "MID",
+        "predicted": 2.441,
+        "actual": 14,
+        "error": -11.56
+      },
+      {
+        "player_id": 87,
+        "web_name": "Ajer",
+        "position": "DEF",
+        "predicted": 2.732,
+        "actual": 14,
+        "error": -11.27
+      },
+      {
+        "player_id": 170,
+        "web_name": "Emegha",
+        "position": "FWD",
+        "predicted": 1.395,
+        "actual": 12,
+        "error": -10.61
+      }
+    ]
+  }
+}
