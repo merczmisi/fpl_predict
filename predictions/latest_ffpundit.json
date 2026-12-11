@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "gw": 15,
- "generated_at": "2026-12-10T06:48:13+00:00",
+ "generated_at": "2026-12-11T14:06:49+00:00",
  "model_version": "20261030_ffpundit",
  "players": [
   {
@@ -75,14 +75,6 @@
    "team_code": 7,
    "has_fixture": true,
    "pred_total_points": 6.238
-  },
-  {
-   "id": 356,
-   "web_name": "Virgil",
-   "position": "DEF",
-   "team_code": 14,
-   "has_fixture": true,
-   "pred_total_points": 5.975
   },
   {
    "id": 1,
@@ -683,6 +675,14 @@
    "team_code": 43,
    "has_fixture": true,
    "pred_total_points": 3.918
+  },
+  {
+   "id": 356,
+   "web_name": "Virgil",
+   "position": "DEF",
+   "team_code": 14,
+   "has_fixture": true,
+   "pred_total_points": 3.896
   },
   {
    "id": 481,
