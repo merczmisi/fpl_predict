@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "gw": 17,
- "generated_at": "2026-12-24T09:39:57+00:00",
+ "generated_at": "2026-12-24T09:43:23+00:00",
  "model_version": "20261030_ffpundit",
  "players": [
   {
@@ -221,14 +221,6 @@
    "pred_total_points": 5.238
   },
   {
-   "id": 183,
-   "web_name": "Rudoni",
-   "position": "MID",
-   "team_code": 9,
-   "has_fixture": true,
-   "pred_total_points": 5.193
-  },
-  {
    "id": 156,
    "web_name": "Neto",
    "position": "MID",
@@ -419,6 +411,14 @@
    "team_code": 94,
    "has_fixture": true,
    "pred_total_points": 4.54
+  },
+  {
+   "id": 183,
+   "web_name": "Rudoni",
+   "position": "MID",
+   "team_code": 9,
+   "has_fixture": true,
+   "pred_total_points": 4.515
   },
   {
    "id": 480,
@@ -1741,18 +1741,18 @@
    "pred_total_points": 1.832
   },
   {
-   "id": 266,
-   "web_name": "Cairney",
-   "position": "MID",
-   "team_code": 54,
-   "has_fixture": true,
-   "pred_total_points": 1.824
-  },
-  {
    "id": 37,
    "web_name": "Lindelöf",
    "position": "DEF",
    "team_code": 7,
+   "has_fixture": true,
+   "pred_total_points": 1.824
+  },
+  {
+   "id": 266,
+   "web_name": "Cairney",
+   "position": "MID",
+   "team_code": 54,
    "has_fixture": true,
    "pred_total_points": 1.824
   },
@@ -2341,18 +2341,18 @@
    "pred_total_points": 1.006
   },
   {
-   "id": 119,
-   "web_name": "Costinha",
-   "position": "DEF",
-   "team_code": 36,
-   "has_fixture": true,
-   "pred_total_points": 1.0
-  },
-  {
    "id": 253,
    "web_name": "Andersen",
    "position": "DEF",
    "team_code": 54,
+   "has_fixture": true,
+   "pred_total_points": 1.0
+  },
+  {
+   "id": 119,
+   "web_name": "Costinha",
+   "position": "DEF",
+   "team_code": 36,
    "has_fixture": true,
    "pred_total_points": 1.0
   },
@@ -2413,18 +2413,18 @@
    "pred_total_points": 0.924
   },
   {
-   "id": 232,
-   "web_name": "O'Brien",
-   "position": "DEF",
-   "team_code": 11,
-   "has_fixture": true,
-   "pred_total_points": 0.923
-  },
-  {
    "id": 268,
    "web_name": "King",
    "position": "MID",
    "team_code": 54,
+   "has_fixture": true,
+   "pred_total_points": 0.923
+  },
+  {
+   "id": 232,
+   "web_name": "O'Brien",
+   "position": "DEF",
+   "team_code": 11,
    "has_fixture": true,
    "pred_total_points": 0.923
   },
@@ -3021,18 +3021,18 @@
    "pred_total_points": 0.338
   },
   {
-   "id": 508,
-   "web_name": "Davies",
-   "position": "DEF",
-   "team_code": 6,
-   "has_fixture": true,
-   "pred_total_points": 0.328
-  },
-  {
    "id": 7,
    "web_name": "Lewis-Skelly",
    "position": "MID",
    "team_code": 3,
+   "has_fixture": true,
+   "pred_total_points": 0.328
+  },
+  {
+   "id": 508,
+   "web_name": "Davies",
+   "position": "DEF",
+   "team_code": 6,
    "has_fixture": true,
    "pred_total_points": 0.328
   },
@@ -3141,18 +3141,18 @@
    "pred_total_points": 0.253
   },
   {
-   "id": 320,
-   "web_name": "Akpom",
-   "position": "FWD",
-   "team_code": 40,
-   "has_fixture": true,
-   "pred_total_points": 0.251
-  },
-  {
    "id": 212,
    "web_name": "Hughes",
    "position": "MID",
    "team_code": 31,
+   "has_fixture": true,
+   "pred_total_points": 0.251
+  },
+  {
+   "id": 320,
+   "web_name": "Akpom",
+   "position": "FWD",
+   "team_code": 40,
    "has_fixture": true,
    "pred_total_points": 0.251
   },
@@ -3285,18 +3285,18 @@
    "pred_total_points": 0.188
   },
   {
-   "id": 208,
-   "web_name": "Sarr",
-   "position": "MID",
-   "team_code": 31,
-   "has_fixture": true,
-   "pred_total_points": 0.185
-  },
-  {
    "id": 439,
    "web_name": "Šeško",
    "position": "FWD",
    "team_code": 1,
+   "has_fixture": true,
+   "pred_total_points": 0.185
+  },
+  {
+   "id": 208,
+   "web_name": "Sarr",
+   "position": "MID",
+   "team_code": 31,
    "has_fixture": true,
    "pred_total_points": 0.185
   },
@@ -3325,18 +3325,18 @@
    "pred_total_points": 0.178
   },
   {
-   "id": 18,
-   "web_name": "Martinelli",
-   "position": "MID",
-   "team_code": 3,
-   "has_fixture": true,
-   "pred_total_points": 0.178
-  },
-  {
    "id": 380,
    "web_name": "Ekitiké",
    "position": "FWD",
    "team_code": 14,
+   "has_fixture": true,
+   "pred_total_points": 0.178
+  },
+  {
+   "id": 18,
+   "web_name": "Martinelli",
+   "position": "MID",
+   "team_code": 3,
    "has_fixture": true,
    "pred_total_points": 0.178
   },
@@ -3453,18 +3453,18 @@
    "pred_total_points": 0.134
   },
   {
-   "id": 190,
-   "web_name": "Tchaouna",
-   "position": "MID",
-   "team_code": 9,
-   "has_fixture": true,
-   "pred_total_points": 0.133
-  },
-  {
    "id": 30,
    "web_name": "Digne",
    "position": "DEF",
    "team_code": 7,
+   "has_fixture": true,
+   "pred_total_points": 0.133
+  },
+  {
+   "id": 190,
+   "web_name": "Tchaouna",
+   "position": "MID",
+   "team_code": 9,
    "has_fixture": true,
    "pred_total_points": 0.133
   },
@@ -3869,18 +3869,18 @@
    "pred_total_points": 0.078
   },
   {
-   "id": 307,
-   "web_name": "Johnson",
-   "position": "DEF",
-   "team_code": 40,
-   "has_fixture": true,
-   "pred_total_points": 0.078
-  },
-  {
    "id": 218,
    "web_name": "Doucouré",
    "position": "MID",
    "team_code": 31,
+   "has_fixture": true,
+   "pred_total_points": 0.078
+  },
+  {
+   "id": 307,
+   "web_name": "Johnson",
+   "position": "DEF",
+   "team_code": 40,
    "has_fixture": true,
    "pred_total_points": 0.078
   },
@@ -4085,42 +4085,10 @@
    "pred_total_points": 0.071
   },
   {
-   "id": 485,
-   "web_name": "Bakwa",
-   "position": "MID",
-   "team_code": 17,
-   "has_fixture": true,
-   "pred_total_points": 0.071
-  },
-  {
-   "id": 323,
-   "web_name": "McAteer",
-   "position": "MID",
-   "team_code": 40,
-   "has_fixture": true,
-   "pred_total_points": 0.071
-  },
-  {
-   "id": 111,
-   "web_name": "Steele",
-   "position": "GKP",
-   "team_code": 36,
-   "has_fixture": true,
-   "pred_total_points": 0.071
-  },
-  {
    "id": 22,
    "web_name": "Nwaneri",
    "position": "MID",
    "team_code": 3,
-   "has_fixture": true,
-   "pred_total_points": 0.071
-  },
-  {
-   "id": 118,
-   "web_name": "Igor",
-   "position": "DEF",
-   "team_code": 36,
    "has_fixture": true,
    "pred_total_points": 0.071
   },
@@ -4133,10 +4101,42 @@
    "pred_total_points": 0.071
   },
   {
+   "id": 111,
+   "web_name": "Steele",
+   "position": "GKP",
+   "team_code": 36,
+   "has_fixture": true,
+   "pred_total_points": 0.071
+  },
+  {
+   "id": 485,
+   "web_name": "Bakwa",
+   "position": "MID",
+   "team_code": 17,
+   "has_fixture": true,
+   "pred_total_points": 0.071
+  },
+  {
+   "id": 118,
+   "web_name": "Igor",
+   "position": "DEF",
+   "team_code": 36,
+   "has_fixture": true,
+   "pred_total_points": 0.071
+  },
+  {
    "id": 103,
    "web_name": "Dasilva",
    "position": "MID",
    "team_code": 94,
+   "has_fixture": true,
+   "pred_total_points": 0.071
+  },
+  {
+   "id": 323,
+   "web_name": "McAteer",
+   "position": "MID",
+   "team_code": 40,
    "has_fixture": true,
    "pred_total_points": 0.071
   },
@@ -4149,10 +4149,10 @@
    "pred_total_points": 0.07
   },
   {
-   "id": 348,
-   "web_name": "Piroe",
+   "id": 607,
+   "web_name": "Jebbison",
    "position": "FWD",
-   "team_code": 2,
+   "team_code": 91,
    "has_fixture": true,
    "pred_total_points": 0.07
   },
@@ -4161,6 +4161,22 @@
    "web_name": "Milosavljević",
    "position": "DEF",
    "team_code": 91,
+   "has_fixture": true,
+   "pred_total_points": 0.07
+  },
+  {
+   "id": 76,
+   "web_name": "Tóth.A",
+   "position": "MID",
+   "team_code": 91,
+   "has_fixture": true,
+   "pred_total_points": 0.07
+  },
+  {
+   "id": 348,
+   "web_name": "Piroe",
+   "position": "FWD",
+   "team_code": 2,
    "has_fixture": true,
    "pred_total_points": 0.07
   },
@@ -4181,14 +4197,6 @@
    "pred_total_points": 0.07
   },
   {
-   "id": 76,
-   "web_name": "Tóth.A",
-   "position": "MID",
-   "team_code": 91,
-   "has_fixture": true,
-   "pred_total_points": 0.07
-  },
-  {
    "id": 540,
    "web_name": "Masuaku",
    "position": "DEF",
@@ -4197,74 +4205,10 @@
    "pred_total_points": 0.07
   },
   {
-   "id": 607,
-   "web_name": "Jebbison",
-   "position": "FWD",
-   "team_code": 91,
-   "has_fixture": true,
-   "pred_total_points": 0.07
-  },
-  {
-   "id": 179,
-   "web_name": "Latibeaudiere",
-   "position": "DEF",
-   "team_code": 9,
-   "has_fixture": true,
-   "pred_total_points": 0.068
-  },
-  {
-   "id": 659,
-   "web_name": "Miley",
-   "position": "MID",
-   "team_code": 4,
-   "has_fixture": true,
-   "pred_total_points": 0.068
-  },
-  {
-   "id": 134,
-   "web_name": "Oriola",
-   "position": "MID",
-   "team_code": 36,
-   "has_fixture": true,
-   "pred_total_points": 0.068
-  },
-  {
-   "id": 178,
-   "web_name": "Bidwell",
-   "position": "DEF",
-   "team_code": 9,
-   "has_fixture": true,
-   "pred_total_points": 0.068
-  },
-  {
-   "id": 657,
-   "web_name": "Nunes",
-   "position": "MID",
-   "team_code": 94,
-   "has_fixture": true,
-   "pred_total_points": 0.068
-  },
-  {
    "id": 661,
    "web_name": "Balcombe",
    "position": "GKP",
    "team_code": 94,
-   "has_fixture": true,
-   "pred_total_points": 0.068
-  },
-  {
-   "id": 49,
-   "web_name": "Iling Jr",
-   "position": "MID",
-   "team_code": 7,
-   "has_fixture": true,
-   "pred_total_points": 0.068
-  },
-  {
-   "id": 654,
-   "web_name": "Graham",
-   "position": "MID",
-   "team_code": 11,
    "has_fixture": true,
    "pred_total_points": 0.068
   },
@@ -4277,10 +4221,50 @@
    "pred_total_points": 0.068
   },
   {
-   "id": 192,
-   "web_name": "Andrews",
-   "position": "MID",
+   "id": 179,
+   "web_name": "Latibeaudiere",
+   "position": "DEF",
    "team_code": 9,
+   "has_fixture": true,
+   "pred_total_points": 0.068
+  },
+  {
+   "id": 178,
+   "web_name": "Bidwell",
+   "position": "DEF",
+   "team_code": 9,
+   "has_fixture": true,
+   "pred_total_points": 0.068
+  },
+  {
+   "id": 654,
+   "web_name": "Graham",
+   "position": "MID",
+   "team_code": 11,
+   "has_fixture": true,
+   "pred_total_points": 0.068
+  },
+  {
+   "id": 659,
+   "web_name": "Miley",
+   "position": "MID",
+   "team_code": 4,
+   "has_fixture": true,
+   "pred_total_points": 0.068
+  },
+  {
+   "id": 49,
+   "web_name": "Iling Jr",
+   "position": "MID",
+   "team_code": 7,
+   "has_fixture": true,
+   "pred_total_points": 0.068
+  },
+  {
+   "id": 657,
+   "web_name": "Nunes",
+   "position": "MID",
+   "team_code": 94,
    "has_fixture": true,
    "pred_total_points": 0.068
   },
@@ -4288,6 +4272,22 @@
    "id": 181,
    "web_name": "Brau",
    "position": "DEF",
+   "team_code": 9,
+   "has_fixture": true,
+   "pred_total_points": 0.068
+  },
+  {
+   "id": 133,
+   "web_name": "Watson",
+   "position": "MID",
+   "team_code": 36,
+   "has_fixture": true,
+   "pred_total_points": 0.068
+  },
+  {
+   "id": 192,
+   "web_name": "Andrews",
+   "position": "MID",
    "team_code": 9,
    "has_fixture": true,
    "pred_total_points": 0.068
@@ -4437,10 +4437,18 @@
    "pred_total_points": 0.068
   },
   {
-   "id": 132,
-   "web_name": "Howell",
+   "id": 134,
+   "web_name": "Oriola",
    "position": "MID",
    "team_code": 36,
+   "has_fixture": true,
+   "pred_total_points": 0.068
+  },
+  {
+   "id": 35,
+   "web_name": "Bogarde",
+   "position": "MID",
+   "team_code": 7,
    "has_fixture": true,
    "pred_total_points": 0.068
   },
@@ -4477,33 +4485,9 @@
    "pred_total_points": 0.068
   },
   {
-   "id": 150,
-   "web_name": "M.Sarr",
-   "position": "DEF",
-   "team_code": 8,
-   "has_fixture": true,
-   "pred_total_points": 0.068
-  },
-  {
    "id": 606,
    "web_name": "Lynch",
    "position": "MID",
-   "team_code": 7,
-   "has_fixture": true,
-   "pred_total_points": 0.068
-  },
-  {
-   "id": 38,
-   "web_name": "A.García",
-   "position": "DEF",
-   "team_code": 7,
-   "has_fixture": true,
-   "pred_total_points": 0.068
-  },
-  {
-   "id": 605,
-   "web_name": "Rowe",
-   "position": "DEF",
    "team_code": 7,
    "has_fixture": true,
    "pred_total_points": 0.068
@@ -4517,18 +4501,26 @@
    "pred_total_points": 0.068
   },
   {
-   "id": 39,
-   "web_name": "Nedeljkovic",
+   "id": 605,
+   "web_name": "Rowe",
    "position": "DEF",
    "team_code": 7,
    "has_fixture": true,
    "pred_total_points": 0.068
   },
   {
-   "id": 35,
-   "web_name": "Bogarde",
-   "position": "MID",
+   "id": 38,
+   "web_name": "A.García",
+   "position": "DEF",
    "team_code": 7,
+   "has_fixture": true,
+   "pred_total_points": 0.068
+  },
+  {
+   "id": 150,
+   "web_name": "M.Sarr",
+   "position": "DEF",
+   "team_code": 8,
    "has_fixture": true,
    "pred_total_points": 0.068
   },
@@ -4549,6 +4541,14 @@
    "pred_total_points": 0.068
   },
   {
+   "id": 39,
+   "web_name": "Nedeljkovic",
+   "position": "DEF",
+   "team_code": 7,
+   "has_fixture": true,
+   "pred_total_points": 0.068
+  },
+  {
    "id": 163,
    "web_name": "D.Essugo",
    "position": "MID",
@@ -4565,8 +4565,8 @@
    "pred_total_points": 0.068
   },
   {
-   "id": 133,
-   "web_name": "Watson",
+   "id": 132,
+   "web_name": "Howell",
    "position": "MID",
    "team_code": 36,
    "has_fixture": true,
